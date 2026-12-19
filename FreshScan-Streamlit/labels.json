@@ -1,0 +1,5 @@
+{
+  "input_size": 160,
+  "fruit_classes": ["Banana", "Bittermelon", "Cucumber", "Eggplant", "Orange", "Papaya", "Pineapple", "Tomato"],
+  "freshness_classes": ["Fresh", "Semi-Fresh", "Rotten"]
+}
